@@ -1,0 +1,363 @@
+
+/* ========================================
+   1. CONFIGURACIÓN GENERAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --verde-principal: #2e8b57;
+    --verde-oscuro: #14532d;
+    --verde-claro: #e8f5e9;
+    --blanco: #ffffff;
+    --negro: #1b1b1b;
+    --gris: #f4f4f4;
+    --texto: #444444;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--blanco);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    color: var(--verde-oscuro);
+}
+
+p {
+    font-size: 16px;
+}
+
+
+/* ========================================
+   2. ENCABEZADO Y NAVEGACIÓN
+======================================== */
+
+#encabezado {
+    width: 100%;
+    padding: 18px 7%;
+    background-color: var(--verde-oscuro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo h1 {
+    color: var(--blanco);
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    color: #d8f3dc;
+    font-size: 13px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a7f3b5;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   3. PRESENTACIÓN
+======================================== */
+
+#presentacion {
+    min-height: 350px;
+    padding: 80px 12%;
+    background: linear-gradient(
+        rgba(20, 83, 45, 0.9),
+        rgba(46, 139, 87, 0.9)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: aparecer 1s ease;
+}
+
+#presentacion h1 {
+    color: var(--blanco);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#presentacion p {
+    max-width: 850px;
+    color: var(--blanco);
+    font-size: 17px;
+}
+
+
+/* ========================================
+   4. SECCIONES DE CLASIFICACIÓN
+======================================== */
+
+#aprovechables,
+#no-aprovechables,
+#organicos,
+#especiales {
+    padding: 70px 12%;
+    text-align: center;
+}
+
+#aprovechables {
+    background-color: var(--blanco);
+}
+
+#no-aprovechables {
+    background-color: var(--gris);
+}
+
+#organicos {
+    background-color: var(--verde-claro);
+}
+
+#especiales {
+    background-color: var(--blanco);
+}
+
+#aprovechables h2,
+#no-aprovechables h2,
+#organicos h2,
+#especiales h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#aprovechables img,
+#no-aprovechables img,
+#organicos img,
+#especiales img {
+    width: 100%;
+    max-width: 480px;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+#aprovechables img:hover,
+#no-aprovechables img:hover,
+#organicos img:hover,
+#especiales img:hover {
+    transform: scale(1.04);
+}
+
+#aprovechables p,
+#no-aprovechables p,
+#organicos p,
+#especiales p {
+    max-width: 850px;
+    margin: 15px auto;
+}
+
+#aprovechables ul,
+#no-aprovechables ul,
+#organicos ul,
+#especiales ul {
+    max-width: 650px;
+    margin: 20px auto;
+    text-align: left;
+    padding-left: 25px;
+}
+
+#aprovechables li,
+#no-aprovechables li,
+#organicos li,
+#especiales li {
+    margin-bottom: 10px;
+}
+
+
+/* ========================================
+   5. CIERRE
+======================================== */
+
+#cierre {
+    padding: 70px 12%;
+    text-align: center;
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+#cierre h2 {
+    color: var(--blanco);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#cierre p {
+    margin-bottom: 25px;
+}
+
+#cierre a {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: var(--blanco);
+    color: var(--verde-oscuro);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#cierre a:hover {
+    background-color: #d8f3dc;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   6. ANIMACIONES
+======================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes subir {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* ========================================
+   7. RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    #encabezado {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    #presentacion {
+        padding: 70px 8%;
+    }
+
+    #aprovechables,
+    #no-aprovechables,
+    #organicos,
+    #especiales {
+        padding: 60px 8%;
+    }
+
+}
+
+
+/* ========================================
+   8. RESPONSIVE - CELULAR
+======================================== */
+
+@media (max-width: 600px) {
+
+    #encabezado {
+        position: relative;
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #presentacion {
+        padding: 60px 7%;
+    }
+
+    #presentacion h1 {
+        font-size: 29px;
+    }
+
+    #presentacion p {
+        font-size: 15px;
+    }
+
+    #aprovechables,
+    #no-aprovechables,
+    #organicos,
+    #especiales,
+    #cierre {
+        padding: 50px 7%;
+    }
+
+    #aprovechables h2,
+    #no-aprovechables h2,
+    #organicos h2,
+    #especiales h2,
+    #cierre h2 {
+        font-size: 25px;
+    }
+
+    #aprovechables img,
+    #no-aprovechables img,
+    #organicos img,
+    #especiales img {
+        height: 220px;
+    }
+
+}

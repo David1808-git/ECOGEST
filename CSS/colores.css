@@ -1,0 +1,485 @@
+
+/* ==========================================
+   1. CONFIGURACIÓN GENERAL
+   Colores, letra y fondo de la página.
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --verde-principal: #16A34A;
+    --verde-oscuro: #14532D;
+    --verde-claro: #DCFCE7;
+    --blanco: #FFFFFF;
+    --negro: #171717;
+    --gris: #F4F7F4;
+    --texto: #333333;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--gris);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   2. ENCABEZADO Y NAVEGACIÓN
+   Logo, descripción y menú principal.
+========================================== */
+
+#encabezado {
+    background-color: var(--verde-oscuro);
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px #00000025;
+}
+
+#encabezado h1 {
+    color: var(--blanco);
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+#encabezado p {
+    color: var(--verde-claro);
+    font-size: 12px;
+}
+
+#encabezado nav {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#encabezado nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    padding: 9px 12px;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#encabezado nav a:hover {
+    background-color: var(--verde-principal);
+    transform: translateY(-3px);
+}
+
+
+/* ==========================================
+   3. ESTILOS GENERALES
+   Espacios y títulos de las secciones.
+========================================== */
+
+section {
+    padding: 75px 10%;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+section h3 {
+    font-size: 20px;
+    margin: 25px 0 12px;
+}
+
+section p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+section li {
+    margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   4. PRESENTACIÓN
+   Portada del código de colores.
+========================================== */
+
+#presentacion {
+    min-height: 420px;
+    background: linear-gradient(135deg, #14532D, #16A34A, #22C55E);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 85px 12%;
+    color: var(--blanco);
+    animation: aparecer 1.2s ease;
+}
+
+#presentacion h1 {
+    color: var(--blanco);
+    font-size: 45px;
+    max-width: 800px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    animation: deslizar 1s ease;
+}
+
+#presentacion p {
+    color: var(--blanco);
+    max-width: 850px;
+    font-size: 17px;
+}
+
+
+/* ==========================================
+   5. CANECA BLANCA
+   Residuos aprovechables.
+========================================== */
+
+#blanca {
+    background-color: var(--blanco);
+    border-left: 10px solid #D1D5DB;
+    text-align: center;
+}
+
+#blanca h2 {
+    color: var(--verde-oscuro);
+    border-bottom: 3px solid #D1D5DB;
+    padding-bottom: 12px;
+}
+
+#blanca img {
+    width: 300px;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    margin: 25px auto;
+    transition: 0.4s;
+}
+
+#blanca img:hover {
+    transform: scale(1.05);
+}
+
+#blanca p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+#blanca ul {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    padding: 20px 45px;
+    background-color: #F3F4F6;
+    border-radius: 12px;
+    text-align: left;
+}
+
+#blanca h3 {
+    color: var(--verde-oscuro);
+}
+
+
+/* ==========================================
+   6. CANECA NEGRA
+   Residuos no aprovechables.
+========================================== */
+
+#negra {
+    background-color: #E5E7EB;
+    border-left: 10px solid var(--negro);
+    text-align: center;
+}
+
+#negra h2 {
+    color: var(--negro);
+    border-bottom: 3px solid #6B7280;
+    padding-bottom: 12px;
+}
+
+#negra img {
+    width: 300px;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    margin: 25px auto;
+    transition: 0.4s;
+}
+
+#negra img:hover {
+    transform: scale(1.05);
+}
+
+#negra p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+#negra h3 {
+    color: var(--negro);
+}
+
+#negra ul {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    padding: 20px 45px;
+    background-color: var(--blanco);
+    border-radius: 12px;
+    text-align: left;
+}
+
+
+/* ==========================================
+   7. CANECA VERDE
+   Residuos orgánicos aprovechables.
+========================================== */
+
+#verde {
+    background-color: var(--verde-claro);
+    border-left: 10px solid var(--verde-principal);
+    text-align: center;
+}
+
+#verde h2 {
+    color: var(--verde-oscuro);
+    border-bottom: 3px solid var(--verde-principal);
+    padding-bottom: 12px;
+}
+
+#verde img {
+    width: 300px;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    margin: 25px auto;
+    transition: 0.4s;
+}
+
+#verde img:hover {
+    transform: scale(1.05);
+}
+
+#verde p {
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+#verde ul {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    padding: 20px 45px;
+    background-color: var(--blanco);
+    border-radius: 12px;
+    text-align: left;
+}
+
+#verde h3 {
+    color: var(--verde-oscuro);
+}
+
+
+/* ==========================================
+   8. RESIDUOS ESPECIALES
+   Información sobre residuos especiales.
+========================================== */
+
+#especiales {
+    background-color: var(--blanco);
+    text-align: center;
+}
+
+#especiales h2 {
+    color: #B45309;
+}
+
+#especiales p {
+    max-width: 900px;
+    margin: 0 auto 25px;
+}
+
+#especiales ul {
+    max-width: 750px;
+    margin: auto;
+    padding: 25px 50px;
+    background-color: #FEF3C7;
+    border-left: 6px solid #D97706;
+    border-radius: 12px;
+    text-align: left;
+}
+
+
+/* ==========================================
+   9. MENSAJE FINAL
+   Cierre y botón para regresar al inicio.
+========================================== */
+
+#cierre {
+    background: linear-gradient(135deg, #14532D, #166534);
+    text-align: center;
+    color: var(--blanco);
+}
+
+#cierre h2 {
+    color: var(--blanco);
+    font-size: 32px;
+}
+
+#cierre p {
+    color: var(--verde-claro);
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+#cierre a {
+    display: inline-block;
+    background-color: var(--blanco);
+    color: var(--verde-oscuro);
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#cierre a:hover {
+    background-color: var(--verde-claro);
+    transform: translateY(-5px);
+    box-shadow: 0 7px 15px #00000025;
+}
+
+
+/* ==========================================
+   10. EFECTOS HOVER
+   Efectos al pasar el cursor por las listas.
+========================================== */
+
+#blanca ul,
+#negra ul,
+#verde ul,
+#especiales ul {
+    transition: 0.3s;
+}
+
+#blanca ul:hover,
+#negra ul:hover,
+#verde ul:hover,
+#especiales ul:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px #00000012;
+}
+
+
+/* ==========================================
+   11. ANIMACIONES - KEYFRAMES
+   Movimientos de entrada de los elementos.
+========================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(-60px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes subir {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* ==========================================
+   12. RESPONSIVE
+   Adaptación para tabletas y celulares.
+========================================== */
+
+@media (max-width: 900px) {
+
+    #encabezado {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #encabezado nav {
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    section {
+        padding: 50px 6%;
+    }
+
+    #presentacion {
+        min-height: 350px;
+        padding: 60px 7%;
+    }
+
+    #presentacion h1 {
+        font-size: 34px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+
+    section h3 {
+        font-size: 18px;
+    }
+
+    #encabezado nav a {
+        font-size: 12px;
+        padding: 7px;
+    }
+
+    #blanca img,
+    #negra img,
+    #verde img {
+        width: 230px;
+        height: 280px;
+    }
+
+    #blanca ul,
+    #negra ul,
+    #verde ul,
+    #especiales ul {
+        padding: 18px 30px;
+    }
+
+}

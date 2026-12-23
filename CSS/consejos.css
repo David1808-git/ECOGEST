@@ -1,0 +1,453 @@
+
+/* ========================================
+   1. CONFIGURACIÓN GENERAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --verde-principal: #2e8b57;
+    --verde-oscuro: #14532d;
+    --verde-claro: #e8f5e9;
+    --blanco: #ffffff;
+    --negro: #1b1b1b;
+    --gris: #f4f4f4;
+    --texto: #444444;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--blanco);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    color: var(--verde-oscuro);
+}
+
+
+/* ========================================
+   2. ENCABEZADO Y NAVEGACIÓN
+======================================== */
+
+#encabezado {
+    width: 100%;
+    padding: 18px 7%;
+    background-color: var(--verde-oscuro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo h1 {
+    color: var(--blanco);
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    color: #d8f3dc;
+    font-size: 13px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a7f3b5;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   3. PRESENTACIÓN
+======================================== */
+
+#presentacion {
+    min-height: 350px;
+    padding: 80px 12%;
+    background: linear-gradient(
+        rgba(20, 83, 45, 0.9),
+        rgba(46, 139, 87, 0.9)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: aparecer 1s ease;
+}
+
+#presentacion h1 {
+    color: var(--blanco);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#presentacion p {
+    max-width: 850px;
+    color: var(--blanco);
+    font-size: 17px;
+}
+
+
+/* ========================================
+   4. CONSEJOS PARA EL HOGAR
+======================================== */
+
+#hogar {
+    padding: 75px 12%;
+    text-align: center;
+    background-color: var(--blanco);
+}
+
+#hogar h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#hogar img {
+    width: 100%;
+    max-width: 550px;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+#hogar img:hover {
+    transform: scale(1.03);
+}
+
+#hogar ul {
+    max-width: 850px;
+    margin: auto;
+    text-align: left;
+    padding-left: 25px;
+}
+
+#hogar li {
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   5. CONSEJOS PARA EL COLEGIO
+======================================== */
+
+#colegio {
+    padding: 75px 12%;
+    text-align: center;
+    background-color: var(--verde-claro);
+}
+
+#colegio h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#colegio img {
+    width: 100%;
+    max-width: 550px;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+#colegio img:hover {
+    transform: scale(1.03);
+}
+
+#colegio ul {
+    max-width: 850px;
+    margin: auto;
+    text-align: left;
+    padding-left: 25px;
+}
+
+#colegio li {
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   6. CONSEJOS PARA LA COMUNIDAD
+======================================== */
+
+#comunidad {
+    padding: 75px 12%;
+    text-align: center;
+    background-color: var(--blanco);
+}
+
+#comunidad h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#comunidad img {
+    width: 100%;
+    max-width: 550px;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+#comunidad img:hover {
+    transform: scale(1.03);
+}
+
+#comunidad ul {
+    max-width: 850px;
+    margin: auto;
+    text-align: left;
+    padding-left: 25px;
+}
+
+#comunidad li {
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   7. HÁBITOS DE LAS 3R
+======================================== */
+
+#habitos {
+    padding: 75px 8%;
+    background-color: var(--verde-claro);
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+#habitos > h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#habitos > img {
+    width: 100%;
+    max-width: 650px;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+#habitos div {
+    flex: 1 1 230px;
+    max-width: 330px;
+    padding: 25px;
+    background-color: var(--blanco);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+#habitos div:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+#habitos h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   8. CIERRE
+======================================== */
+
+#cierre {
+    padding: 70px 12%;
+    text-align: center;
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+#cierre h2 {
+    color: var(--blanco);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#cierre p {
+    margin-bottom: 25px;
+}
+
+#cierre a {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: var(--blanco);
+    color: var(--verde-oscuro);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#cierre a:hover {
+    background-color: #d8f3dc;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   9. ANIMACIONES
+======================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes subir {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* ========================================
+   10. RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    #encabezado {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    #hogar,
+    #colegio,
+    #comunidad {
+        padding: 60px 8%;
+    }
+
+}
+
+
+/* ========================================
+   11. RESPONSIVE - CELULAR
+======================================== */
+
+@media (max-width: 600px) {
+
+    #encabezado {
+        position: relative;
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #presentacion {
+        padding: 60px 7%;
+    }
+
+    #presentacion h1 {
+        font-size: 29px;
+    }
+
+    #presentacion p {
+        font-size: 15px;
+    }
+
+    #hogar,
+    #colegio,
+    #comunidad,
+    #habitos,
+    #cierre {
+        padding: 50px 7%;
+    }
+
+    #hogar h2,
+    #colegio h2,
+    #comunidad h2,
+    #habitos > h2,
+    #cierre h2 {
+        font-size: 25px;
+    }
+
+    #hogar img,
+    #colegio img,
+    #comunidad img {
+        height: 220px;
+    }
+
+    #habitos div {
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+
+}

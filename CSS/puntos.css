@@ -1,0 +1,432 @@
+
+/* ========================================
+   1. CONFIGURACIÓN GENERAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --verde-principal: #2e8b57;
+    --verde-oscuro: #14532d;
+    --verde-claro: #e8f5e9;
+    --blanco: #ffffff;
+    --negro: #1b1b1b;
+    --gris: #f4f4f4;
+    --texto: #444444;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--blanco);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    color: var(--verde-oscuro);
+}
+
+
+/* ========================================
+   2. ENCABEZADO Y NAVEGACIÓN
+======================================== */
+
+#encabezado {
+    width: 100%;
+    padding: 18px 7%;
+    background-color: var(--verde-oscuro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo h1 {
+    color: var(--blanco);
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    color: #d8f3dc;
+    font-size: 13px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a7f3b5;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   3. PRESENTACIÓN
+======================================== */
+
+#presentacion {
+    min-height: 350px;
+    padding: 80px 12%;
+    background: linear-gradient(
+        rgba(20, 83, 45, 0.9),
+        rgba(46, 139, 87, 0.9)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: aparecer 1s ease;
+}
+
+#presentacion h1 {
+    color: var(--blanco);
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+#presentacion p {
+    max-width: 850px;
+    color: var(--blanco);
+    font-size: 17px;
+}
+
+
+/* ========================================
+   4. ¿QUÉ SON LOS PUNTOS ECOLÓGICOS?
+======================================== */
+
+#que-son {
+    padding: 75px 12%;
+    text-align: center;
+    background-color: var(--blanco);
+}
+
+#que-son h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#que-son img {
+    width: 100%;
+    max-width: 650px;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+#que-son img:hover {
+    transform: scale(1.03);
+}
+
+#que-son p {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* ========================================
+   5. COMPONENTES DEL PUNTO ECOLÓGICO
+======================================== */
+
+#componentes {
+    padding: 75px 8%;
+    background-color: var(--verde-claro);
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+#componentes > h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#componentes div {
+    flex: 1 1 250px;
+    max-width: 340px;
+    padding: 25px;
+    background-color: var(--blanco);
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+#componentes div:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+#componentes h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+#componentes img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   6. UBICACIÓN
+======================================== */
+
+#ubicacion {
+    padding: 75px 12%;
+    text-align: center;
+    background-color: var(--blanco);
+}
+
+#ubicacion h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#ubicacion p {
+    max-width: 850px;
+    margin: auto;
+}
+
+#ubicacion ul {
+    max-width: 650px;
+    margin: 25px auto;
+    text-align: left;
+    padding-left: 25px;
+}
+
+#ubicacion li {
+    margin-bottom: 10px;
+}
+
+#ubicacion img {
+    width: 100%;
+    max-width: 650px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 25px auto 0;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+#ubicacion img:hover {
+    transform: scale(1.03);
+}
+
+
+/* ========================================
+   7. IMPORTANCIA
+======================================== */
+
+#importancia {
+    padding: 75px 12%;
+    text-align: center;
+    background-color: var(--verde-claro);
+}
+
+#importancia h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#importancia p {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* ========================================
+   8. CIERRE
+======================================== */
+
+#cierre {
+    padding: 70px 12%;
+    text-align: center;
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+#cierre h2 {
+    color: var(--blanco);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#cierre p {
+    margin-bottom: 25px;
+}
+
+#cierre a {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: var(--blanco);
+    color: var(--verde-oscuro);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#cierre a:hover {
+    background-color: #d8f3dc;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   9. ANIMACIONES
+======================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes subir {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* ========================================
+   10. RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    #encabezado {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    #componentes {
+        padding: 60px 7%;
+    }
+
+}
+
+
+/* ========================================
+   11. RESPONSIVE - CELULAR
+======================================== */
+
+@media (max-width: 600px) {
+
+    #encabezado {
+        position: relative;
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #presentacion {
+        padding: 60px 7%;
+    }
+
+    #presentacion h1 {
+        font-size: 29px;
+    }
+
+    #que-son,
+    #ubicacion,
+    #importancia,
+    #cierre {
+        padding: 50px 7%;
+    }
+
+    #componentes {
+        padding: 50px 7%;
+    }
+
+    #componentes div {
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+
+    #que-son img {
+        height: 240px;
+    }
+
+    #ubicacion img {
+        height: 220px;
+    }
+
+    #presentacion p {
+        font-size: 15px;
+    }
+
+    #componentes > h2,
+    #que-son h2,
+    #ubicacion h2,
+    #importancia h2,
+    #cierre h2 {
+        font-size: 25px;
+    }
+
+}

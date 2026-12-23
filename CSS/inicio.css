@@ -1,0 +1,556 @@
+
+/* ========================================
+   1. CONFIGURACIÓN GENERAL
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --verde-principal: #2e8b57;
+    --verde-oscuro: #14532d;
+    --verde-claro: #e8f5e9;
+    --blanco: #ffffff;
+    --negro: #1b1b1b;
+    --gris: #f4f4f4;
+    --texto: #444444;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--blanco);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    color: var(--verde-oscuro);
+}
+
+p {
+    font-size: 16px;
+}
+
+
+/* ========================================
+   2. ENCABEZADO Y NAVEGACIÓN
+======================================== */
+
+#encabezado {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px 7%;
+    background-color: var(--verde-oscuro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.logo h1 {
+    color: var(--blanco);
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.logo p {
+    color: #d8f3dc;
+    font-size: 13px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a7f3b5;
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   3. PRESENTACIÓN
+======================================== */
+
+#presentacion {
+    min-height: 500px;
+    padding: 100px 12%;
+    background: linear-gradient(
+        rgba(20, 83, 45, 0.88),
+        rgba(46, 139, 87, 0.88)
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--blanco);
+    animation: aparecer 1s ease;
+}
+
+#presentacion h1 {
+    color: var(--blanco);
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#presentacion h2 {
+    color: #d8f3dc;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+#presentacion p {
+    max-width: 900px;
+    font-size: 17px;
+    color: var(--blanco);
+}
+
+
+/* ========================================
+   4. SECCIÓN NOSOTROS
+======================================== */
+
+#nosotros {
+    padding: 80px 12%;
+    text-align: center;
+    background-color: var(--blanco);
+}
+
+#nosotros h1 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#nosotros p {
+    max-width: 950px;
+    margin: auto;
+    font-size: 17px;
+}
+
+
+/* ========================================
+   5. SECCIÓN PROBLEMÁTICA
+======================================== */
+
+#problematica {
+    padding: 80px 10%;
+    background-color: var(--verde-claro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+#problematica h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+#problematica div {
+    flex: 1 1 350px;
+}
+
+#problematica img {
+    width: 100%;
+    max-width: 480px;
+    display: block;
+    margin: auto;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+#problematica img:hover {
+    transform: scale(1.03);
+}
+
+#problematica h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+#problematica p {
+    text-align: justify;
+}
+
+
+/* ========================================
+   6. SECCIÓN SOLUCIÓN
+======================================== */
+
+#solucion {
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+#solucion h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+#solucion div {
+    flex: 1 1 350px;
+}
+
+#solucion img {
+    width: 100%;
+    max-width: 480px;
+    display: block;
+    margin: auto;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+#solucion img:hover {
+    transform: scale(1.03);
+}
+
+#solucion p {
+    margin-bottom: 15px;
+}
+
+#solucion ul {
+    padding-left: 25px;
+}
+
+#solucion li {
+    margin-bottom: 10px;
+}
+
+
+/* ========================================
+   7. OBJETIVOS DEL PROYECTO
+======================================== */
+
+#objetivos {
+    padding: 80px 12%;
+    background-color: var(--verde-claro);
+}
+
+#objetivos h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+#objetivos h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+#objetivos h3 {
+    font-size: 21px;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+#objetivos p {
+    text-align: justify;
+}
+
+#objetivos ul {
+    padding-left: 25px;
+}
+
+#objetivos li {
+    margin-bottom: 10px;
+}
+
+
+/* ========================================
+   8. PÚBLICO AL QUE VA DIRIGIDO
+======================================== */
+
+#publico {
+    padding: 80px 8%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    background-color: var(--blanco);
+}
+
+#publico > h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#publico div {
+    flex: 1 1 220px;
+    max-width: 260px;
+    padding: 25px 18px;
+    text-align: center;
+    background-color: var(--gris);
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+#publico div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+#publico h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+#publico img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+#publico p {
+    font-size: 15px;
+}
+
+
+/* ========================================
+   9. MENSAJE DE CIERRE
+======================================== */
+
+#cierre {
+    padding: 80px 12%;
+    text-align: center;
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+#cierre h1 {
+    color: var(--blanco);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+#cierre h2 {
+    color: #a7f3b5;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+#cierre p {
+    color: var(--blanco);
+    font-size: 17px;
+}
+
+
+/* ========================================
+   10. INVITACIÓN FINAL
+======================================== */
+
+#invitacion {
+    padding: 65px 12%;
+    text-align: center;
+    background-color: var(--verde-claro);
+}
+
+#invitacion h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+#invitacion p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+#invitacion a {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: var(--verde-principal);
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#invitacion a:hover {
+    background-color: var(--verde-oscuro);
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   11. ANIMACIONES
+======================================== */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes subir {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* ========================================
+   12. DISEÑO RESPONSIVE - TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    #encabezado {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    #presentacion {
+        padding: 80px 7%;
+    }
+
+    #presentacion h1 {
+        font-size: 34px;
+    }
+
+    #problematica,
+    #solucion {
+        padding: 60px 7%;
+    }
+
+}
+
+
+/* ========================================
+   13. DISEÑO RESPONSIVE - CELULAR
+======================================== */
+
+@media (max-width: 600px) {
+
+    #encabezado {
+        position: relative;
+        padding: 20px 5%;
+    }
+
+    .logo h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #presentacion {
+        min-height: 420px;
+        padding: 60px 7%;
+    }
+
+    #presentacion h1 {
+        font-size: 29px;
+    }
+
+    #presentacion h2 {
+        font-size: 18px;
+    }
+
+    #presentacion p {
+        font-size: 15px;
+    }
+
+    #nosotros,
+    #objetivos,
+    #cierre {
+        padding: 60px 7%;
+    }
+
+    #problematica,
+    #solucion {
+        padding: 50px 7%;
+        gap: 25px;
+    }
+
+    #problematica h1,
+    #solucion h1,
+    #objetivos h1,
+    #nosotros h1,
+    #publico > h1,
+    #cierre h1 {
+        font-size: 27px;
+    }
+
+    #problematica h2 {
+        font-size: 20px;
+    }
+
+    #publico {
+        padding: 50px 7%;
+    }
+
+    #publico div {
+        max-width: 100%;
+        flex-basis: 100%;
+    }
+
+    #invitacion {
+        padding: 50px 7%;
+    }
+
+    #invitacion h3 {
+        font-size: 23px;
+    }
+
+}
